@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieReview Hub - Discover, Rate & Review Films</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>MovieReview Hub</h1>
+                    <p class="tagline">Where movie enthusiasts discover, rate, and review films</p>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Amazing Movies</h1>
+            <p class="hero-subtitle">Rate, review, and share your thoughts with the community</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search for movies by title...">
+                    <button id="searchBtn" class="search-btn">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+                </div>
+                <p class="search-hint">Try: "Avengers", "Inception", "The Dark Knight"</p>
+            </div>
+        </section>
+
+        <!-- Movies Display -->
+        <section class="movies-section">
+            <div class="section-header">
+                <h2><i class="fas fa-compass"></i> Discover Movies</h2>
+                <p>Browse through thousands of movies and find your next favorite</p>
+            </div>
+            
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Loading amazing movies for you...</p>
+            </div>
+            
+            <div id="moviesContainer" class="movies-grid">
+                <!-- Movies will be loaded here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- User Reviews -->
+        <section class="reviews-section">
+            <div class="section-header">
+                <h2><i class="fas fa-comments"></i> Community Reviews</h2>
+                <p>See what other movie enthusiasts are saying</p>
+            </div>
+            <div id="reviewsContainer" class="reviews-grid">
+                <!-- Reviews will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Movie Details Modal -->
+    <div id="movieModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle"><i class="fas fa-film"></i> Movie Details</h2>
+                <span class="close-btn">&times;</span>
+            </div>
+            <div id="modalBody" class="modal-body">
+                <!-- Modal content will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-film"></i> MovieReview Hub</h3>
+                <p>Your ultimate destination for discovering, rating, and reviewing films. Join our community of movie enthusiasts.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Features</h4>
+                <ul>
+                    <li>Discover Movies</li>
+                    <li>Rate Films</li>
+                    <li>Write Reviews</li>
+                    <li>Community Engagement</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy;  MovieReview Hub. Made with <i class="fas fa-heart"></i> for movie lovers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
